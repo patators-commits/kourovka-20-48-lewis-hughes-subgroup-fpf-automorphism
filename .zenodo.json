@@ -1,0 +1,31 @@
+{
+  "title": "Lewis's Hughes Subgroup & Fixed-Point-Free Automorphism Conjecture (Kourovka Notebook Problem 20.48, 2022): Complete Resolution for p = 2, Involution Automorphisms Across All Primes, and Class-2 Odd p-Groups",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) in the verbatim Subgroup.closure {g : P | g ^ p != 1} != top and Monoid.exponent framework of FormalConjectures/Kourovka/20_48.lean: proves characteristic invariance of H_p(P), Burnside's fixed-point-free involution commutativity theorem, full resolution of Lewis's conjecture for p = 2 (for arbitrary prime automorphism order via surjectivity of x^-1 phi(x)), full resolution for orderOf phi = 2 across all primes p, full resolution for commutative and class-<=2 odd p-groups, and orbit divisibility orderOf phi | |P| - 1 and |H_p(P)| - 1.</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.GR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601138",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/kourovka-20-48-lewis-hughes-subgroup-fpf-automorphism",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
