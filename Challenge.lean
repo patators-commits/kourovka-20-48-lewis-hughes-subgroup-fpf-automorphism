@@ -14,7 +14,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«20.48»
+namespace Kourovka.P20_48
 
 /-- The Hughes subgroup `H_p(P) = ⟨g ∈ P | g^p ≠ 1⟩` matching verbatim the subgroup inside
 `FormalConjectures/Kourovka/20_48.lean`. -/
@@ -79,4 +79,4 @@ theorem orderOf_dvd_card_sub_one_and_hughes
     orderOf φ ∣ Nat.card P - 1 ∧ orderOf φ ∣ Nat.card (hughesSubgroup p P) - 1 := by
   sorry
 
-end Kourovka.«20.48»
+end Kourovka.P20_48

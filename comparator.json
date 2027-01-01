@@ -2,13 +2,13 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Kourovka.«20.48».hughesSubgroup_map_mulAut",
-    "Kourovka.«20.48».comm_of_fpf_order_two",
-    "Kourovka.«20.48».kourovka_20_48.variants.abelian",
-    "Kourovka.«20.48».kourovka_20_48.variants.fpf_order_two",
-    "Kourovka.«20.48».kourovka_20_48.variants.p_eq_two",
-    "Kourovka.«20.48».kourovka_20_48.variants.odd_class_le_two",
-    "Kourovka.«20.48».orderOf_dvd_card_sub_one_and_hughes"
+    "Kourovka.P20_48.hughesSubgroup_map_mulAut",
+    "Kourovka.P20_48.comm_of_fpf_order_two",
+    "Kourovka.P20_48.kourovka_20_48.variants.abelian",
+    "Kourovka.P20_48.kourovka_20_48.variants.fpf_order_two",
+    "Kourovka.P20_48.kourovka_20_48.variants.p_eq_two",
+    "Kourovka.P20_48.kourovka_20_48.variants.odd_class_le_two",
+    "Kourovka.P20_48.orderOf_dvd_card_sub_one_and_hughes"
   ],
   "definition_names": [],
   "permitted_axioms": [

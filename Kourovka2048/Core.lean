@@ -14,7 +14,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«20.48»
+namespace Kourovka.P20_48
 
 /-- The Hughes subgroup `H_p(P) = ⟨g ∈ P | g^p ≠ 1⟩` matching verbatim the subgroup inside
 `FormalConjectures/Kourovka/20_48.lean`. -/
@@ -370,4 +370,4 @@ theorem orderOf_dvd_card_sub_one_and_hughes
     exact h
   · exact characteristic_orbit (hughesSubgroup p P) (fun ψ _ hx => hughes_aut_mem ψ hx) φ hq hfpf
 
-end Kourovka.«20.48»
+end Kourovka.P20_48
